@@ -1,0 +1,49 @@
+INFO  Using log config file: jar:file:/home/decompiler_user/ghidra/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: /home/decompiler_user/.config/ghidra/ghidra_12.1.2_PUBLIC/application.log (LoggingInitialization)  
+INFO  Loading user preferences: /home/decompiler_user/.config/ghidra/ghidra_12.1.2_PUBLIC/preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (3003 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: NativePRNGNonBlocking (SecureRandomFactory)  
+INFO  Trust manager disabled, cacerts have not been set (DefaultTrustManagerFactory)  
+INFO  Headless startup complete (12662 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 59 extension points (20 false positives) (ClassSearcher)  
+INFO  HEADLESS Script Paths:
+    /home/decompiler_user/ghidra/Ghidra/Features/FunctionID/ghidra_scripts
+    /home/decompiler_user/ghidra/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    /home/decompiler_user/ghidra/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    /home/decompiler_user/ghidra/Ghidra/Features/Decompiler/ghidra_scripts
+    /home/decompiler_user/ghidra/Ghidra/Features/FileFormats/ghidra_scripts
+    /home/decompiler_user/ghidra/Ghidra/Processors/Atmel/ghidra_scripts
+    /home/decompiler_user/ghidra/Ghidra/Features/VersionTracking/ghidra_scripts
+    /home/decompiler_user/ghidra/Ghidra/Processors/DATA/ghidra_scripts
+    /home/decompiler_user/ghidra/Ghidra/Features/BSim/ghidra_scripts
+    /home/decompiler_user/ghidra/Ghidra/Debug/Debugger/ghidra_scripts
+    /home/decompiler_user/ghidra/Ghidra/Features/SwiftDemangler/ghidra_scripts
+    /home/decompiler_user/ghidra/Ghidra/Features/PyGhidra/ghidra_scripts
+    /home/decompiler_user/ghidra/Ghidra/Processors/PIC/ghidra_scripts
+    /home/decompiler_user/ghidra/Ghidra/Features/BytePatterns/ghidra_scripts
+    /home/decompiler_user/ghidra/Ghidra/Features/PDB/ghidra_scripts
+    /home/decompiler_user/ghidra/Ghidra/Features/GnuDemangler/ghidra_scripts
+    /home/decompiler_user/ghidra/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    /home/decompiler_user/ghidra/Ghidra/Features/SystemEmulation/ghidra_scripts
+    /home/decompiler_user/ghidra/Ghidra/Processors/8051/ghidra_scripts
+    /home/decompiler_user/ghidra/Ghidra/Features/Base/ghidra_scripts
+    /home/decompiler_user/ghidra/Ghidra/Processors/JVM/ghidra_scripts
+    /home/decompiler_user/ghidra_scripts
+    /home/decompiler_user/ghidra/Ghidra/Features/DecompilerDependent/ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Creating project: /tmp/tmpvnmi3sao/project/temp (HeadlessAnalyzer)  
+INFO  Creating project: /tmp/tmpvnmi3sao/project/temp (DefaultProject)  
+INFO  REPORT: Processing input files:  (HeadlessAnalyzer)  
+INFO       project: /tmp/tmpvnmi3sao/project/temp (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///tmp/tmpvnmi3sao/tmpdidbwk5z (HeadlessAnalyzer)  
+INFO  No load spec found for import file: tmpdidbwk5z (ProgramLoader)  
+ERROR The ProgramLoader could not successfully load file:///tmp/tmpvnmi3sao/tmpdidbwk5z with the provided import parameters. Please ensure that any specified processor/cspec arguments are compatible with the loader that is used during import and try again. (HeadlessAnalyzer)  
+ERROR REPORT: Import failed for file: file:///tmp/tmpvnmi3sao/tmpdidbwk5z (HeadlessAnalyzer)  
+
+openjdk version "21.0.4" 2024-07-16 LTS
+OpenJDK Runtime Environment Microsoft-9889606 (build 21.0.4+7-LTS)
+OpenJDK 64-Bit Server VM Microsoft-9889606 (build 21.0.4+7-LTS, mixed mode)
+
