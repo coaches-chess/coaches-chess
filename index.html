@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Coaches Chess — шахматы со Stockfish 19</title><meta name="claude:search" content="Шахматная игра Coaches Chess с движком Stockfish 19 прямо в браузере. Выбор из 150 соперников с рейтингом Elo от 100 до 3000, разные режимы часов, темы доски. Тёмный дизайн с золотыми акцентами.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Playfair+Display:wght@700&display=swap"><link rel="stylesheet" href="css/style.css"></head>
+<body data-t="classic">
+<header><div class="lg"><svg viewBox="0 0 48 48"><rect width="48" height="48" rx="12" fill="#e8b64a"/><path d="M14 38c0-9 3-14 8-18-3 1-5 3-7 5l-3-3c0-3 4-9 8-13l1-4 3 4c9 1 14 9 14 29z" fill="#070b17"/><circle cx="23" cy="15" r="1.6" fill="#e8b64a"/></svg><div><b>Coaches Chess</b><small>Играй с легендами</small></div></div><span class="eng" id="es">Stockfish 19 · загрузка…</span><span class="u"><span>coaches.github.io</span><button id="cp">📋 Копировать</button></span>
+<select id="th"><option value="classic">Доска: Классика<option value="ocean">Океан<option value="neon">Неон<option value="wood">Дерево</select>
+<select id="ps"><option value="s1">Фигуры: Классика<option value="s2">Неон<option value="s3">Золото</select>
+<select id="col"><option value="w">Белыми<option value="b">Чёрными<option value="r">Случайно</select></header>
+<svg width="0" height="0" style="position:absolute"><defs>
+<symbol id="p" viewBox="0 0 45 45"><circle cx="22.5" cy="13" r="5.5"/><path d="M15 37c0-9 3.5-12 7.5-14 4 2 7.5 5 7.5 14z"/><path d="M12 37h21v3H12z"/></symbol>
+<symbol id="r" viewBox="0 0 45 45"><path d="M11 40h23v-4H11zM14 36h17V22H14zM12 22V13h5v3h3v-3h5v3h3v-3h5v9z"/></symbol>
+<symbol id="b" viewBox="0 0 45 45"><path d="M22.5 6c-4 3-7 7-7 12 0 3 2 5 3.5 6l-5 12h17l-5-12c1.5-1 3.5-3 3.5-6 0-5-3-9-7-12z"/><path d="M12 40h21v-4H12z"/><circle cx="22.5" cy="6" r="2"/></symbol>
+<symbol id="n" viewBox="0 0 45 45"><path d="M14 40c0-9 3-14 8-18-3 1-5 3-7 5l-3-3c0-3 4-9 8-13l1-4 3 4c9 1 14 9 14 29z"/><circle cx="23" cy="16" r="1.3" style="fill:#000"/></symbol>
+<symbol id="q" viewBox="0 0 45 45"><path d="M9 36L7 14l7 10 1-14 6 13 1.5-15 1.5 15 6-13 1 14 7-10-2 22z"/><path d="M9 40h27v-4H9z"/><circle cx="7" cy="13" r="2"/><circle cx="15" cy="9" r="2"/><circle cx="22.5" cy="7" r="2"/><circle cx="30" cy="9" r="2"/><circle cx="38" cy="13" r="2"/></symbol>
+<symbol id="k" viewBox="0 0 45 45"><path d="M22.5 5v9M18.5 9h8" style="fill:none"/><path d="M11 37c-3-9 0-16 8-15-3-6 0-9 3.5-9s6.5 3 3.5 9c8-1 11 6 8 15z"/><path d="M11 40h23v-3H11z"/></symbol>
+</defs></svg>
+<section class="hero"><h1>Выбери соперника</h1><p>150 ботов · от новичка до 3000 Elo · движок Stockfish 19 работает прямо в браузере</p><input id="q" type="search" placeholder="🔍 Поиск по имени или Elo"></section>
+<div id="menu"></div>
+<div id="game">
+<div class="pl" id="bt"></div>
+<div style="position:relative"><div id="bd" class="s1"></div><div id="ov"><div id="ot"></div><div><button id="ag">Ещё партию</button> <button id="mn2">Меню</button></div></div></div>
+<div class="pl"><div class="av" style="background:#456">🙂</div><b>Вы</b><span class="ck" id="cb"></span></div>
+<p id="st"></p>
+<div><button id="un">↩ Отмена хода</button> <button id="rs">🏳 Сдаться</button> <button id="mn">☰ Меню</button></div>
+</div>
+
+<footer>Все совпадения имён и карточек случайны. Все персонажи вымышлены и не похожи на реальных людей. Движок: <a href="https://stockfishchess.org" target="_blank" rel="noopener">Stockfish 19</a> (GPLv3). <a id="pa" href="#">Политика конфиденциальности и отказ от ответственности</a></footer>
+<div id="pv"><div id="pb">
+<h3>Политика конфиденциальности</h3>
+<p>Эта игра работает целиком в вашем браузере. Она не собирает, не хранит и не передаёт никакие личные данные, не использует cookies и не требует регистрации. Ходы и партии существуют только на вашем устройстве, пока открыта страница.</p>
+<p>Если владелец сайта подключает к странице собственную аналитику, рекламу или другие сервисы, на них действуют их собственные правила, и они не относятся к самой игре.</p>
+<h3>Отказ от ответственности</h3>
+<p>Все персонажи, имена, описания и образы в игре вымышлены. Любые совпадения с реальными людьми, живыми или умершими, случайны и не имеют отношения к реальным лицам.</p>
+<p>Описания и шутки персонажей носят развлекательный характер и не выражают мнений автора. Автор не несёт ответственности за мнения, высказывания и действия пользователей и третьих лиц.</p>
+<p>Рейтинги Elo ботов являются игровыми значениями и не соответствуют реальным рейтингам. Игра предоставляется «как есть», без каких-либо гарантий, и автор не отвечает за возможные убытки от её использования.</p>
+<p>Автор не несёт ответственности за юридические последствия, возникшие в связи с использованием игры.</p>
+<p style="text-align:center;font-weight:700">Все совпадения имён и карточек случайны. Все персонажи вымышлены и не похожи на реальных людей.</p>
+<label id="ag2"><input type="checkbox" id="ck2"> Я принимаю политику конфиденциальности и условия</label>
+<div style="text-align:center"><button id="px" disabled>Продолжить</button></div></div></div>
+<div id="md"><div id="mb"><div class="pl" id="mt"></div><div id="mg"></div><div style="text-align:center"><button id="mx">Отмена</button></div></div></div>
+
+
+
+<script src="js/bot-engine.js"></script>
+<script src="js/app.js"></script>
+</body></html>
